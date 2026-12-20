@@ -8,8 +8,8 @@ This function can convert a CSV file to a json file or a json file to a CSV file
 
 #### Arguments
 Two arguments are mandatory:
-`input_file` is the file to convert
-`output_file` is the file returned
+- `input_file` is the file to convert
+- `output_file` is the file returned
 
 #### Usage examples:
 ```bash
