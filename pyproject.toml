@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datakit"
+version = "0.1.0"
+description = "CLI pour manipuler des fichiers de données (CSV, JSON)"
+requires-python = ">=3.11"
+dependencies = ["typer", "rich", "typing", "pytest", "pytest-cov", "ruff", "mypy"]
+
+[project.scripts]
+datakit = "datakit.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
